@@ -145,12 +145,13 @@ If you find any errors in the documentation, missing or unclear sections, or wou
     - Models (LLM) & Harness
         - [Mila local agent & OpenCode](ai/local_agent.md)
         - [Claude Code](ai/claude_code.md)
-    - Context
-        - [Mila Docs MCP Server](ai/mcp.md)
-        - [Mila Docs context](ai/context.md)
-    - Skills
-        - [Mila Skills](ai/mila_skills.md)
-        - [Optimize Your Experiments](ai/optimization.md)
+    - Context & Skills
+        - Mila Docs context
+            - [Mila Docs MCP Server](ai/mcp.md)
+            - [Mila Docs context](ai/context.md)
+        - Skills
+            - [Mila Skills overview](ai/mila_skills.md)
+            - [Optimize your Experiments](ai/optimization.md)
 - [Technical reference](technical_reference/index.md)
     - [Cheatsheet](technical_reference/cheatsheet.md)
     - [Clusters](technical_reference/clusters/index.md)

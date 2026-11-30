@@ -8,15 +8,13 @@ description: >-
 
 # Use the Mila local agent
 
-Mila provides a **locally hosted** AI agent.
+Mila provides a **locally hosted** AI agent. This guide gathers details on
+daily use and specific cases. For a first use, the [Get Started with the Mila Coding Agent](../getting_started/mila_local_agent.md) covers the one-time setup on a local machine.
 
 In this guide:
 
 * **the model** is a LLM hosted on the Mila cluster
 * **the harness** is [OpenCode](http://opencode.ai/), but feel free to use your own.
-
-The [Get Started with the Mila Coding Agent](../getting_started/mila_local_agent.md)
-covers the one-time setup on a local machine.
 
 ??? info "Overview of the agent"
     This open-weight language model (currently `Qwen3.8 Flash Next Fp8`) is
@@ -178,7 +176,7 @@ There are different ways to add Skills with OpenCode: the **automatic discovery*
 === "Configuration file"
     Extra sources — local directories or HTTP catalogs — can be listed in the
     `skills` array of any configuration file. The Mila global configuration
-    already loads the two Mila catalogs from the
+    already loads the Mila catalogs from the
     [mila-iqia/skills](https://github.com/mila-iqia/skills) repository.
 
 ??? info "Personal skills"

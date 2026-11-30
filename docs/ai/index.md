@@ -37,7 +37,7 @@ This section describes what Mila provides to empower you in your research with A
     ---
     Install the Mila skills to automate common workflows.
 
--   [:material-book:{ .lg .middle } __Learn from Mila shared knowledge__](context.md)
+-   [:material-book:{ .lg .middle } __Learn from Mila shared knowledge__](mcp.md)
     { .card }
 
     ---

@@ -146,8 +146,9 @@ They are divided into two plugins:
 
 ### `pytorch-opt-skills` plugin
 
-| `/pytorch-compile` | Diagnose and fix torch.compile problems: graph breaks, recompilation, slow
-  compile time, and compile-mode / runtime tradeoffs. |
+| Skill | Description |
+| ----- | ----------- |
+| `/pytorch-compile` | Diagnose and fix torch.compile problems: graph breaks, recompilation, slow compile time, and compile-mode / runtime tradeoffs. |
 | `/pytorch-dataloader` | Diagnose and fix PyTorch input pipelines that starve the GPU. |
 | `/pytorch-profiler-full` | Find where a PyTorch training step's time goes with torch.profiler. |
 <!--
