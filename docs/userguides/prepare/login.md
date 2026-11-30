@@ -49,15 +49,25 @@ package to help set up a productive environment. Its `mila init` command
 performs some of the steps below automatically. It requires Python 3.9 or
 later:
 
-```bash
-pip install milatools
-mila init
-```
+=== "with `uv` (Recommended)"
+    ```bash
+    uv tool install --upgrade milatools
+    mila init
+    ```
+
+=== "with `pip`"
+    ```bash
+    pip install milatools
+    mila init
+    ```
 
 !!! tip
     If you encounter problems with milatools, try updating it:
 
-    - run `uv tool upgrade milatools` or `pip install -U milatools`
+    === "with `uv`"
+        - run `uv tool upgrade milatools`
+    === "with `pip`"
+        - run `pip install -U milatools`
     - then re-run `mila init` to apply new features and bug fixes.
 
 ### Manual SSH configuration
