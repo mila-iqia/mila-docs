@@ -163,6 +163,7 @@ If you find any errors in the documentation, missing or unclear sections, or wou
             - [Data Transmission](technical_reference/clusters/mila/data_transmission.md)
             - [Monitoring](technical_reference/clusters/mila/monitoring.md)
             - [🔗 Mila intranet](https://sites.google.com/mila.quebec/mila-intranet)
+        - [Lynx cluster](technical_reference/clusters/lynx/index.md)
         - [DRAC clusters](technical_reference/clusters/drac/index.md)
         - [PAICE clusters](technical_reference/clusters/paice/index.md)
     - General Theory

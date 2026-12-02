@@ -46,7 +46,7 @@ The cheat sheet mentions that Tamia has H100 GPUs, but it also has nodes with 8 
 
 ### STACC is called Lynx
 
-The compute cluster originally planned to be called "STACC" is going to be called "Lynx" instead.
+The compute cluster originally planned to be called "STACC" is now "Lynx" instead.
 
 ### The URL to the Mila "mega allocation" for DRAC clusters is outdated
 
