@@ -36,7 +36,7 @@ ssh lynx
 | GPU Model | # | VRAM | Recommended use |
 | --------- | - | ---- | ------- |
 | B200 | 168 (21 nodes x 8) | 180GB | Great for large model training/distributed jobs |
-| RTX | 96 (12 nodes x 8) | 96GB | Good for 1-GPU inference, RL, simulation and graphics |
+| RTX6000 | 96 (12 nodes x 8) | 96GB | Good for 1-GPU inference, RL, simulation and graphics |
 
 ## Storage
 
