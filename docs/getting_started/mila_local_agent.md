@@ -40,7 +40,7 @@ Mila cluster. Any agent harness that supports OpenAI-compatible API can use it.
 We recommend the agent harness OpenCode in this guide, feel free to use another one.
 
 !!! warning "Beta"
-    The Mila agent is in beta. Announcements are posted on the `#mila-local-agent` Slack channel, but this is a community channel.
+    The Mila agent is in beta. Announcements are posted on the [`#mila-local-agent`](https://mila-umontreal.slack.com/archives/C0C3X8MSV98) Slack channel, but this is a community channel.
     Feel free to reach out there or to the IDT team if you encounter issues or have ideas.
 
 !!! success "Requirements"
