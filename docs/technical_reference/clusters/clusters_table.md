@@ -1,6 +1,7 @@
 | Clusters | Maintainer | Portal | More details (allocations, resources...) |
 | -------- | ---------- | ------ | ---------------------------------------- |
 | [Mila](mila/index.md) | Mila | - | [Resources](mila/nodes.md) |
+| [Lynx](lynx/index.md) | Mila & University of Laval | - | [Resources](lynx/index.md#nodes) |
 | [Fir](drac/index.md#fir) | DRAC | - | [More details](https://docs.alliancecan.ca/wiki/Fir/en) |
 | [Nibi](drac/index.md#nibi) | DRAC | [Nibi portal](https://portal.nibi.sharcnet.ca/) | [More details](https://docs.alliancecan.ca/wiki/Nibi/en) |
 | [Rorqual](drac/index.md#rorqual) | DRAC | [Rorqual portal](https://metrix.rorqual.calculquebec.ca/) | [More details](https://docs.alliancecan.ca/wiki/Rorqual/en) |
