@@ -9,11 +9,9 @@ The Lynx cluster is maintained by Mila and the University of Laval.
 
 ## Connection
 
-The accounts used to connect to the Lynx cluster are the same as the [Mila cluster](../mila/index.md) ones. This cluster is also accessible to some startups.
+The accounts and [MFA](../../../getting_started/mfa.md) used to connect to the Lynx cluster are the same as the [Mila cluster](../mila/index.md) ones. This cluster is also accessible to some startups.
 
-The [MFA](../../../getting_started/mfa.md) supports **only** the 6-digit OTP.
-
-The recommended configuration is:
+The recommended SSH configuration is:
 
 ``` title="~/.ssh/config"
 Host lynx
