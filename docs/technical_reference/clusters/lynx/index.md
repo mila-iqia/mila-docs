@@ -1,11 +1,15 @@
+---
+title: Lynx cluster
+description: Access and use of the Lynx cluster.
+---
+
 # Lynx cluster
 
 The Lynx cluster is maintained by Mila and the University of Laval.
 
 ## Connection
 
-The accounts and [MFA](../../getting_started/mfa.md) used to connect to the Lynx cluster are the same as the [Mila cluster](../mila/index.md) ones. This cluster is also
-accessible to some startups
+The accounts and [MFA](../../../getting_started/mfa.md) used to connect to the Lynx cluster are the same as the [Mila cluster](../mila/index.md) ones. This cluster is also accessible to some startups.
 
 The recommended configuration is:
 
@@ -27,30 +31,30 @@ ssh lynx
 
 ## Nodes
 
-| GPU Model | # | VRAM | Advices |
+| GPU Model | # | VRAM | Recommended use |
 | --------- | - | ---- | ------- |
 | B200 | 168 (21 nodes x 8) | 180GB | Great for large model training/distributed jobs |
 | RTX | 96 (12 nodes x 8) | 96GB | Good for 1-GPU inference, RL, simulation and graphics |
 
-## Allocation & Storage
+## Storage
 
 | Path | Quota | Usage |
 | ---- | ----- | ----- |
 | `$HOME` | 100GB | Personal user space; specific libraries, code, binaries |
-| `$SCRATCH` | 5T | Temporary job results; processed datasets; optimized for small files |
+| `$SCRATCH` | 5TB | Temporary job results; processed datasets; optimized for small files |
 
-## Specificities
+## Specifics
 
-**Jobs specificities:**
+**Jobs:**
 
-* The wallclock is 24h (*ie* each job can run 24h max).
+* The time limit is 24h (*i.e.* each job can run 24h max).
 * There is no preemption on this cluster.
 
-**Nodes specificities:**
+**Nodes:**
 
 * There is no Internet on the compute nodes.
 
-**The cluster is currently be tuned:**
+**The cluster is currently being tuned:**
 
-* The cluster is currently evolving: there will be frequent maintenances, updates and improvements
+* The cluster is currently evolving: there will be frequent maintenance, updates and improvements.
 * You can help us by giving your feedback if you encounter any bug: contact [IT Support](https://mila-iqia.atlassian.net/servicedesk/customer/portal/5) or send a message on [#lynx-cluster](https://mila-umontreal.slack.com/archives/C0BNAU1RLUB) on Slack. Thank you!
