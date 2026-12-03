@@ -29,7 +29,7 @@ which will launch the same job n times. Your HPO library will generate different
 for each job.
 
 Orion saves all the results of its optimization process in a database (by default
-a local database named `pickleddb`) You will need to specify its location and the name of your experiment.
+a local database named `pickleddb`). You will need to specify its location and the name of your experiment.
 Optionally you can configure workers which will run in parallel to maximize resource usage.
 
 ```diff
