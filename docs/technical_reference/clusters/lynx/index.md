@@ -49,7 +49,7 @@ ssh lynx
 
 ### Jobs specifics
 
-* The time limit is 24h (*i.e.* each job can run 24h max).
+* The time limit is 24h (i.e. each job can run 24h max).
 * There is no preemption on this cluster.
 
 ### Nodes specifics
@@ -63,8 +63,7 @@ ssh lynx
 Slurm is configured on Lynx to start every job with `--export=NONE`, unlike the Mila cluster, configured with `--export=ALL`: the
 environment of the submission shell is not forwarded to the compute node. The
 job script also runs non-interactively, so `~/.bashrc` is not read. Variables
-exported in a terminal, defined in `~/.bashrc` or set by `module load` before
-submitting are therefore not available inside a job.
+exported in a terminal or defined in `~/.bashrc` before submitting are therefore not available inside a job.
 
 !!! do "Best practice: Define environment inside the job script"
 
