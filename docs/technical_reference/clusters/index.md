@@ -6,16 +6,16 @@
 
 ## Which cluster should I use?
 
-Below is a table to help you choose on which cluster submit your jobs.
+Below is a table to help you choose which cluster to submit your jobs on.
 
-!!! tip "Try [cluv](https://github.com/mila-iqia/cluv) to easily submit jobs across clusters"
+!!! tip "Try [cluv](https://github.com/mila-iqia/cluv) to submit jobs across clusters"
     [cluv](https://github.com/mila-iqia/cluv) is a tool allowing you to
     easily sync your data and submit your code across different clusters. You can use it:
 
-    * if you have no hard restriction on which cluster use, or
-    * **along with this table** by defining a subset on clusters on which you want your jobs to run.
+    * if you have no hard restriction on which cluster to use, or
+    * **along with this table** by defining a subset of clusters on which you want your jobs to run.
 
-    *[A guide is available here.](../../userguides/slurm_guide/cluv/)*
+    [➔ See the cluv guide](../../userguides/slurm_guide/cluv.md)
 
 | Clusters | Usage |
 | -------- | ----- |
