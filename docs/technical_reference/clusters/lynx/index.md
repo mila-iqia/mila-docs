@@ -60,7 +60,7 @@ ssh lynx
 
 !!! warning "The environment of the submission shell is not forwarded to the compute node (details below)."
 
-Slurm is configured on Lynx to start every job with `--export=NONE`: the
+Slurm is configured on Lynx to start every job with `--export=NONE`, unlike the Mila cluster, configured with `--export=ALL`: the
 environment of the submission shell is not forwarded to the compute node. The
 job script also runs non-interactively, so `~/.bashrc` is not read. Variables
 exported in a terminal, defined in `~/.bashrc` or set by `module load` before
