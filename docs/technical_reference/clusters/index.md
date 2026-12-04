@@ -17,7 +17,7 @@ Below is a table to help you choose which cluster to submit your jobs on.
 
     [➔ See the cluv guide](../../userguides/slurm_guide/cluv.md)
 
-| Clusters | Usage |
+| Clusters | Main use cases |
 | -------- | ----- |
 | [Mila](mila/index.md) | Everyday research, development, testing and workloads suited to its available resources |
 | [Lynx](lynx/index.md) | Workloads that can benefit from B200 or RTX 6000 GPUs, particularly new training workloads and GPU-memory-intensive experiments |
