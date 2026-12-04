@@ -7,9 +7,6 @@ description: Access and use of the Lynx cluster.
 
 The Lynx cluster is maintained by Mila and the University of Laval.
 
-!!! warning "The access is still restricted"
-    You will be able to connect to Lynx soon! (but not yet)
-
 ## Connection
 
 The accounts and [MFA](../../../getting_started/mfa.md) used to connect to the Lynx cluster are the same as the [Mila cluster](../mila/index.md) ones. This cluster is also accessible to some startups.
@@ -31,6 +28,8 @@ to the cluster with:
 ```bash
 ssh lynx
 ```
+
+!!! tip "Try lynx.stacc.site as hostname if the given one does not work."
 
 ## Nodes
 
