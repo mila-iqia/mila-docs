@@ -50,7 +50,10 @@ The accounts and [MFA](../../../getting_started/mfa.md) used to connect to the L
     ssh <milausername>@lynx.stacc.site
     ```
 
-!!! tip "Try `lynx.mila.ai` or `lynx.mila.quebec` as the hostname if the hostname above does not resolve."
+!!! warning
+    The domain name `lynx.stacc.site` is temporary. It is intended
+    to eventually use a base domain name of `lynx.mila.ai`; Try using it as
+    the hostname if `lynx.stacc.site` does not resolve.
 
 ## Nodes
 
