@@ -20,12 +20,20 @@ The accounts and [MFA](../../../getting_started/mfa.md) used to connect to the L
     The recommended SSH configuration is:
 
     ``` title="~/.ssh/config"
-    Host lynx
-            User <milausername>
-            Hostname lynx.mila.ai
-            PreferredAuthentications publickey,keyboard-interactive
-            Port 22
-            IdentityFile ~/.ssh/<your_ssh_key>
+    # Lynx
+    Host lynx lynx?                      # Login node aliases
+        Hostname      %h.stacc.site
+    Host lca???? lg?????                 # Compute node aliases
+        Hostname %h.lynx.stacc.site
+    Match host    *.lynx.stacc.site      # Compute node settings
+        ProxyJump   lynx
+    Match host         *.stacc.site      # All-node settings
+        User                     <milausername>
+        IdentityFile             ~/.ssh/<your_ssh_key>
+        Port                     22
+        PreferredAuthentications publickey,keyboard-interactive
+        ServerAliveInterval      60
+        ServerAliveCountMax      3
     ```
 
     After adding it to your `~/.ssh/config` file, you will be able to log in
@@ -39,10 +47,13 @@ The accounts and [MFA](../../../getting_started/mfa.md) used to connect to the L
     Connect to the cluster with:
 
     ```bash
-    ssh <milausername>@lynx.mila.quebec
+    ssh <milausername>@lynx.stacc.site
     ```
 
-!!! tip "Try `lynx.stacc.site` as hostname if the given one does not work."
+!!! warning
+    The domain name `lynx.stacc.site` is temporary. It is intended
+    to eventually use a base domain name of `lynx.mila.ai`; Try using it as
+    the hostname if `lynx.stacc.site` does not resolve.
 
 ## Nodes
 
