@@ -50,14 +50,14 @@ performs some of the steps below automatically. It requires Python 3.9 or
 later:
 
 ```bash
-pip install milatools
+uv tool install --upgrade milatools
 mila init
 ```
 
 !!! tip
     If you encounter problems with milatools, try updating it:
 
-    - run `uv tool upgrade milatools` or `pip install -U milatools`
+    - run `uv tool upgrade milatools`
     - then re-run `mila init` to apply new features and bug fixes.
 
 ### Manual SSH configuration
