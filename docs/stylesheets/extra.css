@@ -109,6 +109,7 @@ a.announce {
           mask-image: var(--md-admonition-icon--dont);
 }
 
+
 a.full-card {
   display: block;
   color: var(--md-typeset-color);
