@@ -5,6 +5,7 @@ _build
 **/*.egg-info
 /docs/examples/**/*.diff
 /docs/examples/**/slurm-*.out
+/docs/help/reusable_knowledge/*
 .python-version
 .venv
 uv.lock

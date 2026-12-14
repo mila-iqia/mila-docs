@@ -164,6 +164,7 @@ extra_css:
 
 hooks:
   - hooks/copy_office_hours.py
+  - hooks/fetch_faq.py
   - docs/hooks/external_links.py
   - docs/hooks/skill_tags.py
   - docs/hooks/sitemap_exclude.py
