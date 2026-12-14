@@ -343,6 +343,7 @@ Below are described two methods to visualize metrics of a job on the cluster:
     *(Replace `<NODE_NAME>` with the compute node name assigned to your `salloc` job.)*
 
     ???tip "Node name"
+
       An example of a node name is `cn-f003`. A list of the Mila cluster's nodes
       can be found in [the Mila cluster nodes pages](../../technical_reference/clusters/mila/nodes.md).
 
