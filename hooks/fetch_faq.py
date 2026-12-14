@@ -18,6 +18,8 @@ import tempfile
 import urllib.request
 from pathlib import PurePosixPath
 
+import yaml
+
 log = logging.getLogger("properdocs.hooks.fetch_faq")
 
 FAQ_REPO = "https://github.com/mila-iqia/faq"
@@ -29,6 +31,7 @@ DEST_URI = "help/reusable_knowledge"  # relative to docs_dir
 INDEX_HEADER = """\
 ---
 title: Reusable knowledge
+section: faq
 description: >-
   Answers to questions met while using the Mila and DRAC clusters, gathered in
   the mila-iqia/faq repository.
@@ -43,8 +46,47 @@ are refreshed at the next build of this site.
 
 """
 
+# Front matter at the top of a Markdown file, closed by '---' or '...'.
+FRONT_MATTER = re.compile(
+    r"\A---[ \t]*\n(.*?)^(?:---|\.\.\.)[ \t]*(?:\n|\Z)", re.DOTALL | re.MULTILINE
+)
+
+
+def _add_metadata(markdown: str, name: str, metadata_key: str, metadata_value: str) -> str:
+    """Add ``<key>: <value>`` to the front matter, keeping any metadata already there.
+
+    The line is inserted as text, so the existing keys, their order and their
+    comments are kept as they are. A key already set by the
+    author is never overwritten.
+    """
+    line = f"{metadata_key}: {metadata_value}\n"
+    match = FRONT_MATTER.match(markdown)
+    if not match:  # no front matter yet: create one
+        return f"---\n{line}---\n\n{markdown}"
+    existing = re.search(rf"^{re.escape(metadata_key)}[ \t]*:(.*)$", match.group(1), re.MULTILINE)
+    if existing:
+        if existing.group(1).split("#")[0].strip().strip("'\"") != metadata_value:
+            log.warning(
+                "%s already sets '%s:%s'; left unchanged, so the site search will "
+                "not filter it out.", name, metadata_key, existing.group(1)
+            )
+        return markdown
+    # Insert right after the opening '---', before the existing keys.
+    start = markdown.index("\n") + 1
+    return markdown[:start] + line + markdown[start:]
+
 
 def _title(markdown: str, fallback: str) -> str:
+    """Title of an entry: the ``title`` of its front matter, else its first ``# `` line."""
+    front_matter = FRONT_MATTER.match(markdown)
+    if front_matter:
+        try:
+            meta = yaml.safe_load(front_matter.group(1)) or {}
+        except yaml.YAMLError:
+            meta = {}
+        if isinstance(meta, dict) and meta.get("title"):
+            return str(meta["title"])
+        markdown = markdown[front_matter.end():]
     match = re.search(r"^#\s+(.+?)\s*$", markdown, re.MULTILINE)
     return match.group(1) if match else fallback
 
@@ -64,6 +106,7 @@ def _download(dest: str) -> None:
                 and parts[2].endswith(".md")
             ):
                 content = tar.extractfile(member).read().decode("utf-8")
+                content = _add_metadata(content, parts[2], "section", "faq")
                 with open(os.path.join(dest, parts[2]), "w", encoding="utf-8") as f:
                     f.write(content)
 
