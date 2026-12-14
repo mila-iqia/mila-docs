@@ -28,7 +28,7 @@ breakthroughs. Making the most of available capacity is vital to the success
 of Mila and its researchers.
 
 Yet, some of Mila's internal compute remains inefficiently used (e.g. idle GPUs
-from inefficient jobs) which slows research progress. Raising awareness of
+from inefficient jobs) which slows research progress. Raising awareness on
 efficient compute usage helps everyone run more experiments and get results
 faster.
 
