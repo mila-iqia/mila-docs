@@ -28,7 +28,7 @@ breakthroughs. Making the most of available capacity is vital to the success
 of Mila and its researchers.
 
 Yet, some of Mila's internal compute remains inefficiently used (e.g. idle GPUs
-from inefficient jobs) which slows research progress. Raising awareness of
+from inefficient jobs) which slows research progress. Raising awareness on
 efficient compute usage helps everyone run more experiments and get results
 faster.
 
@@ -47,23 +47,21 @@ has introduced an awareness system designed to prevent unused GPUs by giving
 users adequate tools to identify and prevent compute waste.
 
 IDT monitor cluster performance metrics, focusing strictly on hardware telemetry,
-never private data or source code. This provides usage
-reports and notifications, and helps you eliminate compute waste.
+never private data or source code. This includes usage reports and notifications, support to help you eliminate compute waste, and an escalation path.
 
-| Tool { style="width: 25%" }   | Purpose { style="width: 25%" }    | What’s in it for you { style="width: 50%" }  |
-| ---------                     | -------------                     | --------------------  |
-| Reports & Dashboard           | ⏱️ Continuous tracking            | Access your data via the public dashboard. Monthly reports sent via Slack to help you track your usage. |
-| Waste notification            | 🔔 Early warning                  | Stay informed in case of significantly low usage, receive tips, and get in touch whenever needed. |
-| IDT Interventions             | 👨‍💻 Expert coaching                | Benefit from 1-on-1 coaching with an expert to analyze your scripts and optimize job efficiency.  |
+![The "Safety net" system](../../_static/images/safety_net_system.png)
 
 ## How IDT may help you
 
-It can be difficult to estimate how much compute your experiments actually need.
+!!! warning "Important"
+    Starting January 2027, in cases of critical and persistent underutilization without adjustment despite repeated alerts and offered coaching, temporary cluster access restrictions may be applied manually to protect computing capacity for the entire community.
+
+It can be difficult to estimate how much compute your experiments actually need, or how to make your workload more efficient.
 IDT is here to support you with:
 
 - One-on-one expert guidance during [Office Hours](../../help/office_hours.md) or via [Slack](../../help/index.md).
-- Support with tracking and reporting tools to help you understand your compute usage.
-- Standard resources and guides to help you diagnose and improve.
+- Support with [tracking and reporting tools](https://sarc.mila.quebec/dash/metrics) to help you understand your compute usage.
+- [Standard resources and guides](../../ai/optimization.md) to help you diagnose and improve.
 
 This system has been co-created with the [Mila Research Compute Committee](https://sites.google.com/mila.quebec/mila-intranet/general/copy-of-thematic-committees/research-computing-committee) and
 will be improved over time. Thank you in advance for sharing your feedback and

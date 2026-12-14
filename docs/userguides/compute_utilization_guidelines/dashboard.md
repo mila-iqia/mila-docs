@@ -5,8 +5,9 @@ description: Understand RGU and SM occupancy metrics and how to read the Compute
 
 # Compute Utilization Dashboard
 
-**[Link to dashboard](https://sarc.mila.quebec/dash/metrics).
-Access granted with Mila credentials.**
+!!! info "[Link to the dashboard](https://sarc.mila.quebec/dash/metrics)"
+    [The dashboard is here.](https://sarc.mila.quebec/dash/metrics)
+    Its access is granted with Mila credentials.
 
 The **Compute Utilization Dashboard** provides visibility into cluster usage.
 Underlying data are refreshed **every hour**. The goal is to help understand job's
