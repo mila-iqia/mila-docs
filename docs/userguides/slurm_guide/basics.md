@@ -21,8 +21,6 @@ with `srun`, then reproduce the same example as a batch job with `sbatch`.
     `milatools`, configure SSH access and connect to the cluster for the first
     time.
 
-&nbsp;
-
 </div>
 
 ## What this guide covers
