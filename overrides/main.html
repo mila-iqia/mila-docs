@@ -60,6 +60,9 @@ and we'll take a look at it!
         translations: {
             button: {buttonText: "Search the docs"},
         },
+        searchParameters: {
+            facetFilters: ["section:-faq"]
+        },
         hitComponent({hit, children}, {html}) {
             const [base, hash] = hit.url.split("#");
             const separator = base.includes("?") ? "&" : "?";
