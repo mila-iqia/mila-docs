@@ -158,7 +158,7 @@ cluv sync --no-sync-datasets
 
 ### Submit a job to a cluster
 
-Submit a job to one cluster with `cluv submit <cluster> <job-script>`:
+Submit a job to one cluster with `cluv submit <cluster> <job-script> <sbatch-args> -- <program-args>`:
 
 ```bash
 cluv submit mila scripts/job.sh --time=00:10:00 -- python main.py --lr 0.01
@@ -170,25 +170,21 @@ script, which passes it to `uv run`.
 
 ### Submit a job to multiple clusters
 
-Replace the cluster name with the special value `first` to submit a job
-to all connected clusters at once:
+Replace the cluster name with the special value `first` to pick the earliest
+cluster that starts the job:
 
 ```bash
 cluv submit first scripts/job.sh -- python main.py
 ```
 
-![cluv submit first](../../_static/images/cluv-submit-first.svg)
-
-`cluv` watches the queue on every cluster and, as soon as one job starts
-running, cancels the duplicate jobs on the other clusters. Clusters whose
-queue is busy are skipped once a job has started elsewhere. Pressing
-`Ctrl+C` during submission cancels every job that was already submitted.
+`cluv` will interogate all connected clusters and submit the job to the one with
+the shortest waiting time.
 
 ### Submit to multiple allocations on the same cluster
 
-The same racing behavior applies to allocations. List several `sbatch_args`
+The same behavior can be applied to allocations. List several `sbatch_args`
 under a cluster's configuration in `pyproject.toml` to have `cluv` try each
-allocation and keep whichever starts first:
+allocation and keep whichever starts the earliest:
 
 ```toml title="pyproject.toml"
 [tool.cluv.clusters.rorqual]
@@ -198,10 +194,9 @@ sbatch_args = [
 ]
 ```
 
-`cluv submit rorqual` then submits one job per allocation, waits until one of
-them starts, and cancels the others. This is useful whenever it is unclear
-which allocation will be scheduled first, for example when one has been used
-more heavily than the other recently.
+`cluv submit rorqual` will try one job per allocation. This is useful
+whenever it is unclear which allocation will be scheduled first, for example
+when one has been used more heavily than the other recently.
 
 ## Monitor clusters and jobs with `cluv status`
 
